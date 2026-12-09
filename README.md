@@ -10,7 +10,7 @@ Busco mi primer puesto como desarrollador full stack, frontend o backend junior,
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| **[EvacuaFor](https://github.com/gonzalolrodriguez/elnino)** | Plataforma web y app móvil para planificar evacuaciones ante inundaciones. Proyecto ganador de AI LAB Misión: Código Formosa. | TypeScript, React, Expo, FastAPI, PostgreSQL, PostGIS |
+| **[EvacuaFor](https://github.com/gonzalolrodriguez/evacuafor)** | Plataforma web y app móvil para planificar evacuaciones ante inundaciones. Proyecto ganador de AI LAB Misión: Código Formosa. | TypeScript, React, Expo, FastAPI, PostgreSQL, PostGIS |
 | **SIREC-B** | Portal para digitalizar rendiciones de cuentas de organismos públicos, con notarización de documentos en la Blockchain Federal Argentina. | TypeScript, NestJS, Next.js, PostgreSQL, Prisma, Docker |
 | **[MuniFor](https://github.com/gonzalolrodriguez/Muni4)** | Gestión municipal: reclamos ciudadanos geolocalizados, cuadrillas y obras. | React, Node.js, Express, MongoDB |
 | **[Pujol e Hijos S.R.L.](https://github.com/gonzalolrodriguez/pujolBackEnd)** | Relevamiento, análisis y diseño de un sistema de gestión comercial, con módulo backend. | PHP, MySQL |

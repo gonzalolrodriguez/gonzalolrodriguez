@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gonzalolrodr%C3%ADguez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:gonzalo.rodriguez677@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:gonzalolrodriguez.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Formosa%2C%20Argentina-Remoto%20%C2%B7%20H%C3%ADbrido-2EA043?style=for-the-badge" alt="Formosa, Argentina · Remoto o híbrido" />
 </p>
 
@@ -134,7 +134,7 @@ Estoy **abierto a oportunidades**. Si buscás a alguien que entienda el problema
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gonzalolrodr%C3%ADguez/"><img src="https://img.shields.io/badge/Conectemos%20en%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectemos en LinkedIn" /></a>
-  <a href="mailto:gonzalo.rodriguez677@gmail.com"><img src="https://img.shields.io/badge/Escribime-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Escribime por email" /></a>
+  <a href="mailto:gonzalolrodriguez.dev@gmail.com"><img src="https://img.shields.io/badge/Escribime-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Escribime por email" /></a>
 </p>
 
 <p align="center">

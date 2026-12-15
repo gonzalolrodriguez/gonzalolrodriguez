@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7DB4FF&height=210&section=header&text=Gonzalo%20Luis%20Rodr%C3%ADguez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Analista%2C%20dise%C3%B1ador%20y%20desarrollador%20de%20software%20multiplataforma&descSize=15&descAlignY=58&animation=fadeIn" alt="Gonzalo Luis Rodríguez — Full Stack Developer · Analista, diseñador y desarrollador de software multiplataforma" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7DB4FF&height=210&section=header&text=Gonzalo%20Luis%20Rodr%C3%ADguez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Analista%2C%20Dise%C3%B1ador%20y%20Desarrollador%20de%20Software%20Multiplataforma&descSize=15&descAlignY=58&animation=fadeIn" alt="Gonzalo Luis Rodríguez — Full Stack Developer · Analista, Diseñador y Desarrollador de Software Multiplataforma" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7DB4FF&center=true&vCenter=true&width=780&lines=Desarrollador+Full+Stack+%28TypeScript%29;Analista%2C+dise%C3%B1ador+y+desarrollador+de+software+multiplataforma;Del+plano+al+producto;Open+to+remote+%26+hybrid+roles" alt="Desarrollador Full Stack · Analista, diseñador y desarrollador de software multiplataforma · Del plano al producto" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7DB4FF&center=true&vCenter=true&width=780&lines=Desarrollador+Full+Stack+%28TypeScript%29;Analista%2C+Dise%C3%B1ador+y+Desarrollador+de+Software+Multiplataforma;Del+plano+al+producto;Open+to+remote+%26+hybrid+roles" alt="Desarrollador Full Stack · Analista, Diseñador y Desarrollador de Software Multiplataforma · Del plano al producto" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@ Me gusta trabajar el sistema completo: **entender el proceso real, modelarlo y d
 
 ```ts
 const gonzalo = {
-  rol: ["Desarrollador Full Stack", "Analista, diseñador y desarrollador de software multiplataforma"],
+  rol: ["Desarrollador Full Stack", "Analista, Diseñador y Desarrollador de Software Multiplataforma"],
   ubicacion: "Formosa, Argentina",
   modalidad: ["Remoto", "Híbrido"],
   frontend: ["TypeScript", "JavaScript", "React"],

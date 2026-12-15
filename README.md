@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7DB4FF&height=210&section=header&text=Gonzalo%20Luis%20Rodr%C3%ADguez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Analista%2C%20Dise%C3%B1ador%20y%20Desarrollador%20de%20Software%20Multiplataforma&descSize=15&descAlignY=58&animation=fadeIn" alt="Gonzalo Luis Rodríguez — Full Stack Developer · Analista, Diseñador y Desarrollador de Software Multiplataforma" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:7DB4FF&height=210&section=header&text=Gonzalo%20Rodr%C3%ADguez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Analista%2C%20Dise%C3%B1ador%20y%20Desarrollador%20de%20Software%20Multiplataforma&descSize=15&descAlignY=58&animation=fadeIn" alt="Gonzalo Rodríguez — Full Stack Developer · Analista, Diseñador y Desarrollador de Software Multiplataforma" width="100%" />
 </p>
 
 <p align="center">

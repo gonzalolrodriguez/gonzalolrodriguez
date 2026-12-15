@@ -24,15 +24,16 @@ const gonzalo = {
   ubicacion: "Formosa, Argentina",
   modalidad: ["Remoto", "Híbrido"],
   frontend: ["TypeScript", "JavaScript", "React"],
-  backend: ["Node.js", "Express", "Python", "FastAPI"],
-  datos: ["PostgreSQL"],
+  backend: ["Node.js", "Express", "NestJS", "Python", "FastAPI"],
+  datos: ["PostgreSQL", "MongoDB", "Redis"],
+  ia: ["Google ADK", "Gemini", "RAG", "LangChain", "Chroma"],
   formacion: [
     "Tec. Univ. en Análisis y Diseño de Software — UNaF",
     "Tec. Sup. en Desarrollo de Software Multiplataforma — IPF",
     "Tec. Univ. en Higiene y Seguridad Laboral — Siglo 21",
   ],
   idiomas: { espanol: "nativo", ingles: "intermedio" },
-  busco: ["Full Stack Jr.", "Frontend Jr.", "Backend Jr.", "Analista Funcional"],
+  busco: ["Full Stack Jr.", "Frontend Jr.", "Backend Jr."],
 };
 ```
 
@@ -42,16 +43,27 @@ const gonzalo = {
 
 ---
 
+## 🌱 Open source
+
+> [!NOTE]
+> **[ECC · Everything Claude Code](https://github.com/affaan-m/ECC)** — ⭐ más de 320 000 estrellas en GitHub.
+> Mi corrección quedó integrada en la rama `main`: las reglas de Antigravity ahora reciben su disparador de activación, con pruebas que lo verifican.
+> [`51bb249`](https://github.com/affaan-m/ECC/commit/51bb249d19d365daac8468fecd625fdac025cef6) · `fix(antigravity): give antigravity-home rules an activation trigger` · **+37 −16** en 4 archivos · integrado vía [#4293](https://github.com/affaan-m/ECC/pull/4293)
+
+---
+
 ## 🚀 Proyectos destacados
 
 | | Proyecto | Qué resuelve | Stack |
 |:-:|---|---|---|
-| 🏆 | **EvacuaFor** 🔒 | Planificación de evacuaciones ante inundaciones: solicitudes de asistencia, tareas, alertas y datos geográficos, con soporte para conectividad limitada. Portal web + app móvil. | <img src="https://skillicons.dev/icons?i=ts,react,py,fastapi,postgres" height="28" alt="TypeScript, React, Python, FastAPI, PostgreSQL" /> |
+| 🏆 | **[EvacuaFor](https://github.com/gonzalolrodriguez/evacuafor)** | Planificación de evacuaciones ante inundaciones: solicitudes de asistencia, tareas, alertas y datos geográficos, con soporte para conectividad limitada. Portal web + app móvil. | <img src="https://skillicons.dev/icons?i=ts,react,py,fastapi,postgres" height="28" alt="TypeScript, React, Python, FastAPI, PostgreSQL" /> |
 | ⛓️ | **SIREC-B** 🔒 | Rendición de cuentas de organismos públicos con notarización del hash de cada documento en la Blockchain Federal Argentina (BFA). Práctica profesional (IPF · convenio con el Tribunal de Cuentas de Formosa). | <img src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,postgres,prisma,docker" height="28" alt="TypeScript, NestJS, Next.js, PostgreSQL, Prisma, Docker" /> |
+| 🩺 | **Clínica Benitez** 🔒 | Agente de IA con Google ADK y Gemini para asistencia administrativa (institución ficticia): RAG con cita de documento y página, permisos por rol y aprobación humana para la única acción de escritura. Seguridad evaluada frente al OWASP Top 10 para LLM, 171 pruebas con pytest. | <img src="https://skillicons.dev/icons?i=py,fastapi,react,ts" height="28" alt="Python, FastAPI, React, TypeScript" /> <sub>+ Google ADK · Gemini · Chroma · LangChain</sub> |
+| 🧩 | **Gestión Académica SOA** 🔒 | Arquitectura orientada a servicios con un bus de servicios (ESB) propio: ruteo por nombre lógico, registro con latidos, balanceo, contratos estandarizados e inscripción compuesta con compensación. Trabajo grupal; el desarrollo completo estuvo a mi cargo. | <img src="https://skillicons.dev/icons?i=ts,nodejs,express,react,tailwind,postgres,docker,nginx" height="28" alt="TypeScript, Node.js, Express, React, Tailwind CSS, PostgreSQL, Docker, nginx" /> |
 | 🏙️ | **[MuniFor](https://github.com/gonzalolrodriguez/MuniFor)** | Gestión municipal: reclamos ciudadanos geolocalizados, cuadrillas y seguimiento de obras. | <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" height="28" alt="React, Node.js, Express, MongoDB" /> |
 | 📦 | **[Pujol e Hijos S.R.L.](https://github.com/gonzalolrodriguez/pujolBackEnd)** | Relevamiento, análisis y diseño de un sistema de gestión comercial para una empresa mayorista, con módulo backend. | <img src="https://skillicons.dev/icons?i=php,mysql" height="28" alt="PHP, MySQL" /> |
 
-<sub>🔒 Repositorio privado.</sub>
+<sub>🔒 Repositorio privado: si querés saber más sobre alguno de estos proyectos, escribime.</sub>
 
 ---
 
@@ -66,10 +78,10 @@ const gonzalo = {
 **También trabajé con**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,nestjs,prisma,mongodb,redis,mysql,php,docker,jest,githubactions,git,linux,tailwind,vite&perline=14" alt="Next.js, NestJS, Prisma, MongoDB, Redis, MySQL, PHP, Docker, Jest, GitHub Actions, Git, Linux, Tailwind CSS, Vite" />
+  <img src="https://skillicons.dev/icons?i=nextjs,nestjs,prisma,mongodb,redis,mysql,php,docker,jest,githubactions,git,tailwind,vite,nginx&perline=14" alt="Next.js, NestJS, Prisma, MongoDB, Redis, MySQL, PHP, Docker, Jest, GitHub Actions, Git, Tailwind CSS, Vite, nginx" />
 </p>
 
-<sub>Además: React Native + Expo · Playwright · Supertest · PostGIS · pgRouting</sub>
+<sub>Además: React Native + Expo · Docker Compose · Playwright · Supertest · pytest · PostGIS · pgRouting</sub>
 
 **IA en mi flujo de trabajo**
 
@@ -78,6 +90,7 @@ const gonzalo = {
   <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/MCP-191919?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
 </p>
 
 **🔭 Explorando:** ciencia de datos (Pandas, scikit-learn) y desarrollo móvil.
@@ -109,7 +122,9 @@ const gonzalo = {
 
 **Full Stack Developer** (TypeScript · React · Node.js · Python/FastAPI · PostgreSQL) and **Software Analyst & Designer** based in Formosa, Argentina.
 Winner of **AI LAB Misión: Código Formosa 2026** with EvacuaFor, a flood-evacuation planning platform built in three days.
-Looking for my first role as a Full Stack, Frontend or Backend Junior Developer, or Functional Analyst — **open to remote and hybrid positions**.
+Open source contributor to **[ECC · Everything Claude Code](https://github.com/affaan-m/ECC)** (320k+ stars): my fix landed on `main`.
+I also build AI agents with Google ADK and Gemini (RAG, role-based permissions, human approval) and service-oriented systems with their own service bus.
+Looking for my first role as a Full Stack, Frontend or Backend Junior Developer — **open to remote and hybrid positions**.
 
 ---
 
